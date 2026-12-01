@@ -50,8 +50,13 @@ static void placeCheckpoint() {
 }
 
 static void removeCheckpoint() {
-    if (auto pl = PlayLayer::get(); pl && pl->m_isPracticeMode) pl->removeLastCheckpoint();
+    auto pl = PlayLayer::get();
+    if (!pl || !pl->m_isPracticeMode) return;
+    if (!pl->m_checkpointArray->empty()) {
+        pl->removeCheckpoint(false);
+    }
 }
+
 
 // ---- Editor ----------------------------------------------------------------
 
