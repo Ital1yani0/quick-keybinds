@@ -1,0 +1,83 @@
+{
+	"geode": "v6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "aTeare.quick-binds",
+	"name": "Quick Binds",
+	"version": "v1.0.0",
+	"developer": "aTeare",
+	"description": "Rebindable keybinds for extra gameplay and editor actions.",
+	"tags": ["gameplay", "editor", "enhancement", "offline"],
+	"settings": {
+		"gameplay-title": {
+			"type": "title",
+			"name": "Gameplay"
+		},
+		"jump": {
+			"type": "keybind",
+			"name": "Jump",
+			"description": "Extra key(s) for jump. Hold works like the normal jump button. The default jump keys keep working too.",
+			"default": "J",
+			"category": "gameplay"
+		},
+		"restart-level": {
+			"type": "keybind",
+			"name": "Restart level",
+			"default": "Alt+R",
+			"category": "gameplay"
+		},
+		"pause-level": {
+			"type": "keybind",
+			"name": "Pause",
+			"default": "Alt+P",
+			"category": "gameplay"
+		},
+		"toggle-practice": {
+			"type": "keybind",
+			"name": "Toggle practice mode",
+			"default": "Alt+M",
+			"category": "gameplay"
+		},
+		"place-checkpoint": {
+			"type": "keybind",
+			"name": "Place checkpoint",
+			"default": "Alt+C",
+			"category": "gameplay"
+		},
+		"remove-checkpoint": {
+			"type": "keybind",
+			"name": "Remove last checkpoint",
+			"default": "Alt+X",
+			"category": "gameplay"
+		},
+		"editor-title": {
+			"type": "title",
+			"name": "Editor"
+		},
+		"toggle-playtest": {
+			"type": "keybind",
+			"name": "Toggle playtest",
+			"default": "Alt+T",
+			"category": "editor"
+		},
+		"deselect-all": {
+			"type": "keybind",
+			"name": "Deselect all",
+			"default": "Alt+D",
+			"category": "editor"
+		},
+		"editor-undo": {
+			"type": "keybind",
+			"name": "Undo",
+			"default": "Alt+Z",
+			"category": "editor"
+		},
+		"editor-redo": {
+			"type": "keybind",
+			"name": "Redo",
+			"default": "Alt+Y",
+			"category": "editor"
+		}
+	}
+}
