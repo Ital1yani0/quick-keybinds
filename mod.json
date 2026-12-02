@@ -1,83 +1,105 @@
 {
 	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2091",
 		"android": "2.2091"
 	},
-	"id": "aTeare.quick-binds",
-	"name": "Quick Binds",
+	"id": "ateare.keybinds",
+	"name": "aTeare keybinds",
 	"version": "v1.0.0",
 	"developer": "aTeare",
-	"description": "Rebindable keybinds for extra gameplay and editor actions.",
-	"tags": ["gameplay", "editor", "enhancement", "offline"],
+	"description": "Extra rebindable keys for jumping, platformer movement and level editor actions.",
+	"tags": ["gameplay", "editor", "utility"],
 	"settings": {
-		"gameplay-title": {
+		"title-gameplay": {
 			"type": "title",
 			"name": "Gameplay"
 		},
-		"jump": {
+		"jump-p1": {
 			"type": "keybind",
-			"name": "Jump",
-			"description": "Extra key(s) for jump. Hold works like the normal jump button. The default jump keys keep working too.",
-			"default": "J",
+			"name": "Jump (player 1)",
+			"description": "Extra jump key for player 1. Works in levels and in editor playtest. Hold = hold the jump button.",
+			"default": ["F"],
 			"category": "gameplay"
 		},
-		"restart-level": {
+		"jump-p2": {
 			"type": "keybind",
-			"name": "Restart level",
-			"default": "Alt+R",
+			"name": "Jump (player 2)",
+			"description": "Extra jump key for player 2 (dual mode / 2-player).",
+			"default": ["J"],
 			"category": "gameplay"
 		},
-		"pause-level": {
+		"left-p1": {
 			"type": "keybind",
-			"name": "Pause",
-			"default": "Alt+P",
+			"name": "Move left (player 1)",
+			"description": "Platformer mode: move player 1 left.",
+			"default": ["Q"],
 			"category": "gameplay"
 		},
-		"toggle-practice": {
+		"right-p1": {
 			"type": "keybind",
-			"name": "Toggle practice mode",
-			"default": "Alt+M",
+			"name": "Move right (player 1)",
+			"description": "Platformer mode: move player 1 right.",
+			"default": ["E"],
 			"category": "gameplay"
 		},
-		"place-checkpoint": {
+		"left-p2": {
 			"type": "keybind",
-			"name": "Place checkpoint",
-			"default": "Alt+C",
+			"name": "Move left (player 2)",
+			"description": "Platformer mode: move player 2 left.",
+			"default": ["U"],
 			"category": "gameplay"
 		},
-		"remove-checkpoint": {
+		"right-p2": {
 			"type": "keybind",
-			"name": "Remove last checkpoint",
-			"default": "Alt+X",
+			"name": "Move right (player 2)",
+			"description": "Platformer mode: move player 2 right.",
+			"default": ["O"],
 			"category": "gameplay"
 		},
-		"editor-title": {
+		"title-editor": {
 			"type": "title",
 			"name": "Editor"
 		},
-		"toggle-playtest": {
+		"editor-playtest": {
 			"type": "keybind",
-			"name": "Toggle playtest",
-			"default": "Alt+T",
-			"category": "editor"
-		},
-		"deselect-all": {
-			"type": "keybind",
-			"name": "Deselect all",
-			"default": "Alt+D",
+			"name": "Playtest / stop",
+			"default": ["Alt+P"],
 			"category": "editor"
 		},
 		"editor-undo": {
 			"type": "keybind",
 			"name": "Undo",
-			"default": "Alt+Z",
+			"default": ["Alt+Z"],
 			"category": "editor"
 		},
 		"editor-redo": {
 			"type": "keybind",
 			"name": "Redo",
-			"default": "Alt+Y",
+			"default": ["Alt+Y"],
+			"category": "editor"
+		},
+		"editor-copy": {
+			"type": "keybind",
+			"name": "Copy",
+			"default": ["Alt+C"],
+			"category": "editor"
+		},
+		"editor-paste": {
+			"type": "keybind",
+			"name": "Paste",
+			"default": ["Alt+V"],
+			"category": "editor"
+		},
+		"editor-duplicate": {
+			"type": "keybind",
+			"name": "Duplicate (copy + paste)",
+			"default": ["Alt+D"],
+			"category": "editor"
+		},
+		"editor-delete": {
+			"type": "keybind",
+			"name": "Delete selected",
+			"default": ["Alt+X"],
 			"category": "editor"
 		}
 	}
